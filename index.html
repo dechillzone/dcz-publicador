@@ -38,13 +38,14 @@
 <h3>Ya realizado</h3>
 <ul>
   <li>La aplicación está creada en Meta y tiene configurados los permisos que se describen en la sección 4.</li>
+  <li>El programa local de publicación y el almacenamiento cifrado de tokens están desarrollados. Se probaron sin conexión con Meta y sin usar un token real.</li>
 </ul>
 
 <h3>Previsto, todavía no en funcionamiento</h3>
 <ul>
   <li>La conexión de la aplicación con la página y la cuenta de Instagram.</li>
-  <li>La generación y el almacenamiento de credenciales de acceso (tokens).</li>
-  <li>La publicación de contenido y el registro de las publicaciones.</li>
+  <li>La generación, el almacenamiento y el uso de credenciales de acceso reales (tokens).</li>
+  <li>La publicación de contenido y el registro de publicaciones reales.</li>
 </ul>
 <p>A la fecha de esta versión, la aplicación no ha publicado contenido ni ha obtenido datos de la página o de la cuenta de Instagram por medio de las API. Las secciones siguientes describen el tratamiento previsto, salvo donde se indica que algo ya ocurre. Esta política se actualizará cuando esas funciones se activen o si cambian.</p>
 
@@ -78,10 +79,10 @@
 <p>Los videos de origen ya se guardan en la cuenta de Dropbox del administrador y en su computadora, donde también se preparan las versiones para publicar. Está previsto que la aplicación tome de allí solo los videos autorizados y los envíe a Meta.</p>
 
 <h3>Tokens y otras credenciales de la aplicación</h3>
-<p>A la fecha de esta versión no se ha generado ni almacenado ningún token de la aplicación. El almacenamiento cifrado todavía no está implementado. Está previsto:</p>
+<p>A la fecha de esta versión no se ha generado ni almacenado ningún token de la aplicación. El almacenamiento cifrado está implementado con la protección de datos de Windows y se comprobó con datos de prueba. Cuando se genere el primer token, está previsto:</p>
 <ul>
-  <li>Antes de generar el primer token, implementar y comprobar su almacenamiento cifrado en la computadora del administrador, o en un mecanismo seguro de secretos.</li>
-  <li>Al generarlo, introducirlo directamente en una ventana segura de esa computadora, sin enviarlo por chat ni por correo.</li>
+  <li>Guardarlo cifrado en la computadora del administrador, vinculado a su usuario de Windows.</li>
+  <li>Introducirlo directamente en una ventana segura de esa computadora, sin enviarlo por chat ni por correo.</li>
   <li>Limitar su acceso a los activos de De Chill Zone.</li>
 </ul>
 
@@ -103,7 +104,7 @@
 <p>También podrían comunicarse datos cuando una ley o una autoridad competente lo exija. Estos proveedores pueden tratar información en países distintos al del responsable.</p>
 
 <h2>7. Registro de publicaciones y conservación</h2>
-<p>El registro de la aplicación todavía no está en funcionamiento. Está previsto guardarlo en la computadora del administrador, solo para comprobar resultados y evitar publicaciones duplicadas, con estos datos:</p>
+<p>El registro de la aplicación está preparado, pero todavía no contiene publicaciones. Se guardará en la computadora del administrador, solo para comprobar resultados y evitar publicaciones duplicadas, con estos datos:</p>
 <ul>
   <li>Nombre del archivo y huella digital del video (un código que permite reconocer duplicados).</li>
   <li>Plataforma y cuenta de destino.</li>
