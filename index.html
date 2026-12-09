@@ -35,32 +35,30 @@
 <h2>2. Qué es la aplicación y en qué estado se encuentra</h2>
 <p>DCZ Publicador es una herramienta de uso interno. Su finalidad es publicar videos y reels autorizados en la página de Facebook De Chill Zone y en la cuenta de Instagram @dechillzoneinsta, mediante las API oficiales de Meta. No ofrece registro ni servicios al público.</p>
 
-<h3>Ya realizado</h3>
-<ul>
-  <li>La aplicación está creada en Meta y tiene configurados los permisos que se describen en la sección 4.</li>
-  <li>Se generó un token de acceso, que está guardado con cifrado en la computadora del administrador.</li>
-  <li>La aplicación se conectó a Meta para identificar la página y la cuenta de Instagram. Leyó sus nombres e identificadores, sin publicar contenido.</li>
-</ul>
+<h3>Fase piloto</h3>
+<p>La aplicación está en fase piloto. Solo publica contenido aprobado por el administrador, y cada intento de envío a Meta queda anotado en el registro que se describe en la sección 7.</p>
 
-<h3>Previsto, todavía no en funcionamiento</h3>
+<h3>Funciones</h3>
 <ul>
-  <li>La publicación de contenido y el registro de publicaciones reales. Hasta ahora solo se han probado de forma simulada.</li>
+  <li>Conexión con Meta: en uso. La aplicación utiliza un token de acceso, guardado con cifrado en la computadora del administrador, para identificar la página y la cuenta de Instagram.</li>
+  <li>Preparación de videos: implementada. La aplicación crea en la computadora del administrador una copia adaptada a los requisitos de Meta, sin cambiar el video original. Este paso no envía nada a Meta.</li>
+  <li>Envío y publicación: forman parte de la fase piloto. Se probaron de forma simulada antes de usarse con contenido real, y permanecen desactivados hasta que el administrador los habilita.</li>
 </ul>
-<p>A la fecha de esta versión, la aplicación no ha publicado contenido. Las secciones siguientes distinguen lo que ya ocurre de lo previsto. Esta política se actualizará cuando esas funciones se activen o si cambian.</p>
+<p>Esta política se actualizará si cambian estas funciones o cuando termine la fase piloto.</p>
 
 <h2>3. Qué información puede tratar</h2>
 <ul>
-  <li>Datos básicos del perfil de Facebook de la persona que administra y autoriza la aplicación, como su identificador, su nombre y su foto de perfil.</li>
+  <li>Nombre e identificador del perfil técnico que usa la aplicación en Meta, llamado DCZ Publicador Bot. La aplicación no utiliza el perfil personal de Facebook del administrador.</li>
   <li>Datos de la página, del portfolio comercial y de la cuenta de Instagram administrados: nombres, identificadores e información básica del perfil.</li>
-  <li>Contenido elegido para publicar: videos, portadas, títulos, descripciones y etiquetas. Los videos pueden mostrar la imagen o la voz de otras personas.</li>
-  <li>Registro de cada publicación, detallado en la sección 7: archivo, identificador, enlace, fecha, hora, plataforma, estado y posibles errores.</li>
+  <li>Contenido elegido para publicar: el video y el texto que lo acompaña, que puede incluir etiquetas. Los videos pueden mostrar la imagen o la voz de otras personas.</li>
+  <li>Registro de cada publicación, detallado en la sección 7.</li>
   <li>Credenciales de acceso emitidas por Meta (tokens).</li>
   <li>Datos de quien escriba al correo de contacto: su dirección, su nombre y el contenido del mensaje, para responderle.</li>
 </ul>
 <p>La aplicación no solicita contraseñas de Facebook o Instagram, mensajes privados ni datos de pago. Tampoco tiene previsto recopilar datos de seguidores o de personas que comentan, aunque alguno de los permisos de Meta pueda permitir técnicamente consultar parte de esa información.</p>
 
 <h2>4. Para qué se usan los permisos</h2>
-<p>Hasta ahora los permisos solo se han usado para identificar la página y la cuenta. Se utilizarán únicamente para administrar la página y la cuenta indicadas en esta política y publicar contenido autorizado por su administrador:</p>
+<p>Los permisos se usan únicamente para identificar la página y la cuenta indicadas en esta política, publicar en ellas el contenido aprobado por su administrador y comprobar el resultado:</p>
 <ul>
   <li><code>pages_show_list</code>: identificar la página administrada.</li>
   <li><code>pages_read_engagement</code>: leer información de la página y comprobar lo publicado.</li>
@@ -68,21 +66,21 @@
   <li><code>instagram_basic</code>: identificar la cuenta de Instagram y leer su información básica y su contenido.</li>
   <li><code>instagram_content_publish</code>: publicar contenido en la cuenta de Instagram.</li>
   <li><code>business_management</code>: permiso incluido por Meta para trabajar con los activos del portfolio comercial.</li>
-  <li><code>public_profile</code>: permiso incluido por Meta para leer los datos básicos del perfil de quien autoriza la aplicación.</li>
+  <li><code>public_profile</code>: permiso incluido por Meta para leer los datos básicos del perfil que usa la aplicación.</li>
 </ul>
 <p>Los datos no se usan ni se usarán para publicidad, para elaborar perfiles de personas ni para venderlos.</p>
 
 <h2>5. Dónde se guardan y cómo se protegen los datos</h2>
 
 <h3>Videos</h3>
-<p>Los videos de origen ya se guardan en la cuenta de Dropbox del administrador y en su computadora, donde también se preparan las versiones para publicar. Está previsto que la aplicación tome de allí solo los videos autorizados y los envíe a Meta.</p>
+<p>Los videos de origen ya se guardan en la cuenta de Dropbox del administrador y en su computadora, donde también se preparan las versiones para publicar. La aplicación toma de allí el video elegido y crea una copia preparada en la misma computadora. Solo la envía a Meta cuando el administrador aprueba la publicación.</p>
 
 <h3>Token de acceso de Meta</h3>
 <p>Un token es una clave que permite a la aplicación actuar en Facebook e Instagram, dentro de los permisos concedidos, sin usar contraseñas.</p>
 
-<h3>Ya implementado</h3>
+<h3>Funcionamiento</h3>
 <ul>
-  <li>Uso actual: identificar la página y la cuenta de Instagram. El token pertenece a un usuario técnico que solo tiene asignados el contenido de la página De Chill Zone, el contenido de @dechillzoneinsta y la prueba de esta aplicación.</li>
+  <li>Uso: identificar la página y la cuenta de Instagram y, cuando el administrador aprueba una publicación, enviar el contenido y consultar el resultado. El token pertenece a un usuario técnico que solo tiene asignados el contenido de la página De Chill Zone, el contenido de @dechillzoneinsta y la prueba de esta aplicación.</li>
   <li>Almacenamiento: se guarda cifrado con la protección de datos de Windows, en la computadora del administrador y vinculado a su usuario. La aplicación no lo guarda en Dropbox, en esta página web ni en el registro de publicaciones.</li>
   <li>Introducción: se pega en una ventana que oculta su contenido. Al guardarlo, la ventana vacía el portapapeles. Si el historial del portapapeles de Windows está activado, debe borrarse aparte.</li>
   <li>Transmisión: la aplicación lo envía solo a servidores de Meta, por conexión cifrada, y rechaza otras direcciones y redirecciones.</li>
@@ -90,9 +88,8 @@
   <li>Vigencia: no tiene una fecha de vencimiento programada. El administrador puede revocarlo en cualquier momento desde Meta.</li>
 </ul>
 
-<h3>Previsto o a cargo del administrador</h3>
+<h3>A cargo del administrador</h3>
 <ul>
-  <li>Uso previsto: cuando la publicación se active, enviar el contenido autorizado y comprobar el resultado.</li>
   <li>Eliminación: no es automática. La aplicación incluye una función para borrar el archivo cifrado, y la revocación se hace en Meta. El administrador realizará ambas acciones cuando la aplicación deje de usarse, cuando se retire el acceso o si sospecha que alguien más pudo conocer el token.</li>
   <li>Reemplazo: guardar otro token sustituye al archivo anterior, pero no anula el token antiguo. El administrador debe revocarlo en Meta.</li>
 </ul>
@@ -107,7 +104,7 @@
 <h2>6. Con quién se comparten los datos</h2>
 <p>Los datos no se venden. Pueden intervenir los siguientes terceros, que aplican sus propias condiciones y políticas de privacidad:</p>
 <ul>
-  <li>Meta Platforms: está previsto que reciba los videos, los textos y las solicitudes necesarias para publicar en Facebook e Instagram. Una vez publicado, el contenido es público.</li>
+  <li>Meta Platforms: recibe las solicitudes de conexión y, cuando el administrador aprueba una publicación, el video y el texto. Una vez publicado, el contenido es público.</li>
   <li>Dropbox: ya almacena, en la cuenta del administrador, videos de origen y versiones preparadas para publicar.</li>
   <li>Anthropic (Claude): asistente de inteligencia artificial que ya se utiliza para configurar y desarrollar la herramienta. Puede procesar nombres e identificadores de las cuentas, textos, videos y resultados técnicos. No se le muestran tokens ni contraseñas. Puede ejecutar en la computadora del administrador los programas que usan el token.</li>
   <li>El proveedor que aloja esta página web: puede registrar datos técnicos de las visitas, como la dirección IP.</li>
@@ -116,20 +113,24 @@
 <p>También podrían comunicarse datos cuando una ley o una autoridad competente lo exija. Estos proveedores pueden tratar información en países distintos al del responsable.</p>
 
 <h2>7. Registro de publicaciones y conservación</h2>
-<p>El registro de la aplicación está preparado, pero todavía no contiene publicaciones. Se guardará en la computadora del administrador, solo para comprobar resultados y evitar publicaciones duplicadas, con estos datos:</p>
+<p>La aplicación anota cada intento de envío a Meta en un registro guardado en la computadora del administrador. Sirve para comprobar resultados y evitar publicaciones duplicadas. Contiene:</p>
 <ul>
   <li>Nombre del archivo y huella digital del video (un código que permite reconocer duplicados).</li>
-  <li>Plataforma y cuenta de destino.</li>
-  <li>Título y descripción publicados.</li>
-  <li>Fecha y hora de la publicación, prevista y real.</li>
-  <li>Identificador y enlace de la publicación.</li>
-  <li>Resultado, comprobación de visibilidad y mensajes de error.</li>
+  <li>Código interno de la ficha, plataforma y cuenta de destino.</li>
+  <li>Texto de la publicación.</li>
+  <li>Hora prevista, si la hay, y hora en que se anotó cada resultado. En una publicación programada, no se registra automáticamente la hora exacta en que Meta la publica.</li>
+  <li>Identificador de la publicación y su enlace, cuando Meta lo entrega.</li>
+  <li>Resultado y mensajes de error.</li>
+  <li>Comprobación de visibilidad: es manual. El administrador revisa si el público puede ver la publicación y después se anota.</li>
 </ul>
-<p>No está previsto que el registro contenga tokens, contraseñas, mensajes, comentarios ni datos de seguidores.</p>
+<p>El registro no está diseñado para guardar tokens, contraseñas, mensajes, comentarios ni datos de seguidores.</p>
 
-<h3>Plazos previstos</h3>
+<h3>Copia preparada y ficha</h3>
+<p>Por cada video preparado, la aplicación guarda en la computadora del administrador una copia del video y una ficha. La ficha incluye la cuenta de destino, el texto, la hora prevista, la duración, los datos para reconocer el archivo y un código de aprobación. Ambas se conservan hasta que el administrador las borra manualmente, aunque el video no llegue a publicarse.</p>
+
+<h3>Plazos de conservación</h3>
 <ul>
-  <li>Registro: mientras sea necesario para operar la aplicación. Los datos obtenidos de Meta se eliminarán lo antes posible cuando dejen de ser necesarios o cuando la aplicación deje de usarse.</li>
+  <li>Registro, copias preparadas y fichas: mientras sean necesarios para operar la aplicación. El borrado es manual. El administrador los eliminará lo antes posible cuando dejen de ser necesarios o cuando la aplicación deje de usarse.</li>
   <li>Token: solo mientras se use. El administrador lo elimina y lo revoca como se explica en la sección 5.</li>
   <li>Videos: los administra el responsable en su propio archivo y pueden conservarse después de publicados. Puedes solicitar la eliminación de un video en el que aparezcas.</li>
   <li>Correos sobre privacidad: el tiempo necesario para atender la solicitud.</li>
