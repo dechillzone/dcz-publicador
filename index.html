@@ -18,7 +18,7 @@
 <body>
 <main>
 <h1>Política de privacidad de DCZ Publicador</h1>
-<p>Fecha de entrada en vigor: 7 de diciembre de 2026</p>
+<p>Fecha de entrada en vigor: 8 de diciembre de 2026</p>
 
 <p>Esta política explica qué datos trata la aplicación DCZ Publicador, para qué los usa, con quién los comparte y cómo solicitar su eliminación o corrección.</p>
 
@@ -38,16 +38,15 @@
 <h3>Ya realizado</h3>
 <ul>
   <li>La aplicación está creada en Meta y tiene configurados los permisos que se describen en la sección 4.</li>
-  <li>El programa local de publicación y el almacenamiento cifrado de tokens están desarrollados. Se probaron sin conexión con Meta y sin usar un token real.</li>
+  <li>Se generó un token de acceso, que está guardado con cifrado en la computadora del administrador.</li>
+  <li>La aplicación se conectó a Meta para identificar la página y la cuenta de Instagram. Leyó sus nombres e identificadores, sin publicar contenido.</li>
 </ul>
 
 <h3>Previsto, todavía no en funcionamiento</h3>
 <ul>
-  <li>La conexión de la aplicación con la página y la cuenta de Instagram.</li>
-  <li>La generación, el almacenamiento y el uso de credenciales de acceso reales (tokens).</li>
-  <li>La publicación de contenido y el registro de publicaciones reales.</li>
+  <li>La publicación de contenido y el registro de publicaciones reales. Hasta ahora solo se han probado de forma simulada.</li>
 </ul>
-<p>A la fecha de esta versión, la aplicación no ha publicado contenido ni ha obtenido datos de la página o de la cuenta de Instagram por medio de las API. Las secciones siguientes describen el tratamiento previsto, salvo donde se indica que algo ya ocurre. Esta política se actualizará cuando esas funciones se activen o si cambian.</p>
+<p>A la fecha de esta versión, la aplicación no ha publicado contenido. Las secciones siguientes distinguen lo que ya ocurre de lo previsto. Esta política se actualizará cuando esas funciones se activen o si cambian.</p>
 
 <h2>3. Qué información puede tratar</h2>
 <ul>
@@ -61,7 +60,7 @@
 <p>La aplicación no solicita contraseñas de Facebook o Instagram, mensajes privados ni datos de pago. Tampoco tiene previsto recopilar datos de seguidores o de personas que comentan, aunque alguno de los permisos de Meta pueda permitir técnicamente consultar parte de esa información.</p>
 
 <h2>4. Para qué se usan los permisos</h2>
-<p>Los permisos están configurados, pero todavía no se usan. Se utilizarán únicamente para administrar la página y la cuenta indicadas en esta política y publicar contenido autorizado por su administrador:</p>
+<p>Hasta ahora los permisos solo se han usado para identificar la página y la cuenta. Se utilizarán únicamente para administrar la página y la cuenta indicadas en esta política y publicar contenido autorizado por su administrador:</p>
 <ul>
   <li><code>pages_show_list</code>: identificar la página administrada.</li>
   <li><code>pages_read_engagement</code>: leer información de la página y comprobar lo publicado.</li>
@@ -78,13 +77,26 @@
 <h3>Videos</h3>
 <p>Los videos de origen ya se guardan en la cuenta de Dropbox del administrador y en su computadora, donde también se preparan las versiones para publicar. Está previsto que la aplicación tome de allí solo los videos autorizados y los envíe a Meta.</p>
 
-<h3>Tokens y otras credenciales de la aplicación</h3>
-<p>A la fecha de esta versión no se ha generado ni almacenado ningún token de la aplicación. El almacenamiento cifrado está implementado con la protección de datos de Windows y se comprobó con datos de prueba. Cuando se genere el primer token, está previsto:</p>
+<h3>Token de acceso de Meta</h3>
+<p>Un token es una clave que permite a la aplicación actuar en Facebook e Instagram, dentro de los permisos concedidos, sin usar contraseñas.</p>
+
+<h3>Ya implementado</h3>
 <ul>
-  <li>Guardarlo cifrado en la computadora del administrador, vinculado a su usuario de Windows.</li>
-  <li>Introducirlo directamente en una ventana segura de esa computadora, sin enviarlo por chat ni por correo.</li>
-  <li>Limitar su acceso a los activos de De Chill Zone.</li>
+  <li>Uso actual: identificar la página y la cuenta de Instagram. El token pertenece a un usuario técnico que solo tiene asignados el contenido de la página De Chill Zone, el contenido de @dechillzoneinsta y la prueba de esta aplicación.</li>
+  <li>Almacenamiento: se guarda cifrado con la protección de datos de Windows, en la computadora del administrador y vinculado a su usuario. La aplicación no lo guarda en Dropbox, en esta página web ni en el registro de publicaciones.</li>
+  <li>Introducción: se pega en una ventana que oculta su contenido. Al guardarlo, la ventana vacía el portapapeles. Si el historial del portapapeles de Windows está activado, debe borrarse aparte.</li>
+  <li>Transmisión: la aplicación lo envía solo a servidores de Meta, por conexión cifrada, y rechaza otras direcciones y redirecciones.</li>
+  <li>Clave de la página: Meta entrega otra clave al conectarse. La aplicación la usa en memoria y no la escribe en archivos ni registros. Windows puede copiar parte de la memoria al disco, por ejemplo al hibernar, y la aplicación no controla esas copias.</li>
+  <li>Vigencia: no tiene una fecha de vencimiento programada. El administrador puede revocarlo en cualquier momento desde Meta.</li>
 </ul>
+
+<h3>Previsto o a cargo del administrador</h3>
+<ul>
+  <li>Uso previsto: cuando la publicación se active, enviar el contenido autorizado y comprobar el resultado.</li>
+  <li>Eliminación: no es automática. La aplicación incluye una función para borrar el archivo cifrado, y la revocación se hace en Meta. El administrador realizará ambas acciones cuando la aplicación deje de usarse, cuando se retire el acceso o si sospecha que alguien más pudo conocer el token.</li>
+  <li>Reemplazo: guardar otro token sustituye al archivo anterior, pero no anula el token antiguo. El administrador debe revocarlo en Meta.</li>
+</ul>
+<p>El cifrado protege el archivo guardado, pero no elimina todos los riesgos. Un programa que se ejecute con el usuario de Windows del administrador podría acceder al token.</p>
 
 <h3>Contraseñas</h3>
 <p>La aplicación no solicita ni guarda contraseñas de Facebook o Instagram.</p>
@@ -97,7 +109,7 @@
 <ul>
   <li>Meta Platforms: está previsto que reciba los videos, los textos y las solicitudes necesarias para publicar en Facebook e Instagram. Una vez publicado, el contenido es público.</li>
   <li>Dropbox: ya almacena, en la cuenta del administrador, videos de origen y versiones preparadas para publicar.</li>
-  <li>Anthropic (Claude): asistente de inteligencia artificial que ya se utiliza para configurar y desarrollar la herramienta. Puede procesar nombres e identificadores de las cuentas, textos, videos y resultados técnicos. No está previsto facilitarle tokens ni contraseñas.</li>
+  <li>Anthropic (Claude): asistente de inteligencia artificial que ya se utiliza para configurar y desarrollar la herramienta. Puede procesar nombres e identificadores de las cuentas, textos, videos y resultados técnicos. No se le muestran tokens ni contraseñas. Puede ejecutar en la computadora del administrador los programas que usan el token.</li>
   <li>El proveedor que aloja esta página web: puede registrar datos técnicos de las visitas, como la dirección IP.</li>
   <li>El proveedor del correo de contacto: procesa los mensajes que se envíen a esa dirección.</li>
 </ul>
@@ -118,7 +130,7 @@
 <h3>Plazos previstos</h3>
 <ul>
   <li>Registro: mientras sea necesario para operar la aplicación. Los datos obtenidos de Meta se eliminarán lo antes posible cuando dejen de ser necesarios o cuando la aplicación deje de usarse.</li>
-  <li>Tokens: solo mientras se usen. Se eliminarán al vencer, al reemplazarse o al revocarse el acceso.</li>
+  <li>Token: solo mientras se use. El administrador lo elimina y lo revoca como se explica en la sección 5.</li>
   <li>Videos: los administra el responsable en su propio archivo y pueden conservarse después de publicados. Puedes solicitar la eliminación de un video en el que aparezcas.</li>
   <li>Correos sobre privacidad: el tiempo necesario para atender la solicitud.</li>
 </ul>
